@@ -1,0 +1,31 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; color: #0a0a0a; line-height: 1.5; background: white; }
+a { color: var(--accent); text-decoration: none; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+.hero { background: linear-gradient(135deg, var(--primary) 0%, color-mix(in srgb, var(--primary) 70%, var(--accent)) 100%); color: white; padding: 140px 0 120px; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; bottom: -80px; right: -80px; width: 400px; height: 400px; background: var(--accent); border-radius: 50%; opacity: 0.2; }
+.hero h1 { font-size: 84px; line-height: 0.95; letter-spacing: -0.04em; margin-bottom: 24px; font-weight: 900; position: relative; z-index: 1; }
+.hero p.tagline { font-size: 26px; opacity: 0.9; margin-bottom: 40px; max-width: 720px; position: relative; z-index: 1; }
+.hero .cta { display: inline-block; background: white; color: var(--primary); padding: 18px 36px; border-radius: 100px; font-weight: 700; font-size: 18px; position: relative; z-index: 1; }
+
+.section { padding: 100px 0; }
+.section h2 { font-size: 56px; margin-bottom: 40px; letter-spacing: -0.03em; font-weight: 900; }
+.about p { font-size: 22px; max-width: 800px; color: #1f2937; line-height: 1.6; }
+
+.services { background: #fafafa; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+.service-card { background: white; padding: 40px; border-radius: 24px; transition: transform .2s; border: 2px solid transparent; }
+.service-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.service-card h3 { font-size: 26px; margin-bottom: 12px; color: var(--primary); font-weight: 800; }
+.service-card p { color: #4b5563; font-size: 16px; }
+
+.contact { background: var(--primary); color: white; padding: 100px 0; }
+.contact h2 { color: white; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-top: 32px; }
+.contact-item .label { opacity: 0.6; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
+.contact-item .value { font-size: 22px; font-weight: 600; }
+
+.reviews-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.15); padding: 10px 20px; border-radius: 999px; font-size: 14px; font-weight: 600; backdrop-filter: blur(10px); }
+
+footer { padding: 48px 0; text-align: center; color: #6b7280; font-size: 14px; }

@@ -1,0 +1,19 @@
+{
+  "name": "Wingstop",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Wingstop. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+1 314-776-9464",
+  "address": "3626 South Grand Boulevard, Saint Louis, MO, 63118",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63118",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#085c16",
+    "accent": "#bfde08"
+  },
+  "recommended_domain": "wingstop.us",
+  "template": "bold"
+}
